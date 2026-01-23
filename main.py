@@ -34,3 +34,16 @@ if personAge > 60:
 
 if  60 < personAge < 70:
     print("you in between of 60 and 70")
+
+if "five" == "five":
+    print("hi")
+
+if "5" == 5:
+    print("hello thiere")
+
+things = "there are 2 books and food on the table"
+if "food" in things:
+    print("you like food because you bigback")
+
+if "caca" not in things:
+    print("you dont caca on table")
